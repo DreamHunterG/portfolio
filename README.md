@@ -1,22 +1,20 @@
 # Portfolio - Sonia Cano G.
 
-Portafolio profesional de Sonia Cano G., desarrolladora de software con experiencia en JavaScript, React, Flutter, MySQL y más.
+Portafolio profesional de Sonia Cano Guerrero, desarrolladora de software: frontend, QA y ciberseguridad.
 
 ## 🌐 Características
 
-- **Diseño responsivo** con Bootstrap 5
-- **Slider de tecnologías** con navegación interactiva
-- **Pomodoro timer** integrado
-- **Animaciones suaves** y transiciones
-- **Optimizado para SEO**
+- **Diseño responsivo** sin frameworks, con la paleta azul zafiro de la marca
+- **Accesible (WCAG 2.2)**: contraste AAA, enlace para saltar al contenido, foco visible, menú móvil con `aria-expanded` y respeto a `prefers-reduced-motion`
+- **Experiencia, proyectos y hackathones** actualizados a 2026
+- **CV descargable** en PDF compatible con ATS (`Sonia_Cano_CV.pdf`)
+- **Pomodoro** como herramienta aparte en `/pomodoro`
 
 ## 🛠️ Tecnologías
 
-- HTML5
-- CSS3
+- HTML5 semántico
+- CSS3 (variables, grid, flexbox)
 - JavaScript (Vanilla)
-- Bootstrap 5
-- JSON (datos dinámicos)
 
 ## 📁 Estructura del Proyecto
 
@@ -24,16 +22,16 @@ Portafolio profesional de Sonia Cano G., desarrolladora de software con experien
 portfolio/
 ├── index.html           # Página principal
 ├── css/
-│   └── styles.css       # Estilos principales
+│   └── styles.css       # Estilos y paleta accesible
 ├── js/
-│   └── main.js          # Lógica JavaScript
+│   └── main.js          # Menú móvil accesible
 ├── data/
-│   └── frases.json      # Frases motivacionales
+│   └── frases.json      # Frases motivacionales (Pomodoro)
 ├── pomodoro/            # Aplicación Pomodoro
 │   ├── pomodoro.html
 │   ├── pomodoro.css
 │   └── pomodoro.js
-├── assets/              # Recursos estáticos
+├── Sonia_Cano_CV.pdf    # CV descargable
 ├── vercel.json          # Configuración Vercel
 └── README.md            # Este archivo
 ```
